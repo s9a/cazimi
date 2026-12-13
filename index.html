@@ -6,22 +6,30 @@
 
 <meta name="viewport" content="width=device-width">
 <meta name="theme-color" content="purple">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
 <meta name="description" content="as if in the heart of the Sun">
 <link rel="license" href="LICENSE.txt">
   
 <style media=screen>
   :focus { outline: thick double }
-  :any-link { font-weight: bold }
+  :any-link { font-weight: bold; color: inherit }
   :any-link:hover { text-decoration-style: double }
-  html { color: mistyrose; background: purple; }
-  mark { color: purple; background: mistyrose; }
-  :any-link { color: aqua; background: indigo; }
-  ::selection { color: navy; background: aqua; }
+  ::selection { background: fuchsia; color: black }
+  html { background: indigo; color: pink }
+  main { margin: 1em }
+  :any-link { color: palegoldenrod }
+  @media (prefers-color-scheme: light) {
+    :any-link { color: darkblue }
+    ::selection { background: indigo; color: pink }
+    html { background: pink; color: indigo }
+  }
 </style>
 
 <main>
-  <h1>cazimi</h1>
+  <h1>
+    <i lang="la">Cazimi</i><br>
+    <i lang="ar-Latn">ka-<b>ṣamīm</b> ash-shams</i>
+  </h1>
   <p>
     <i lang="la">Cazimi</i> is a medieval Latin transliteration of the Arabic phrase 
     <i lang="ar" dir="rtl">كَصَمِيمِ الشَّمْسِ</i> (<i lang="ar-Latn">ka-<b>ṣamīm</b> ash-shams</i>), 
